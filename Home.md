@@ -36,8 +36,9 @@ This wiki serves as a centralized hub for documentation, project management, and
   cd webappfrontend
   npm install
 
-Folder Structure
-pages/: Contains all the frontend pages.
-components/: Reusable React components.
-api/: API endpoints.
-firebase.js: Firebase integration and configuration.
+
+### Folder Structure
+- `pages/`: Contains all the frontend pages.
+- `components/`: Reusable React components.
+- `api/`: API endpoints.
+- `firebase.js`: Firebase integration and configuration.

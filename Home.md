@@ -1,4 +1,4 @@
-# webappfrontend Wiki
+# Noctua Wiki
 
 Welcome to the **Noctua**!
 
@@ -15,9 +15,9 @@ This wiki serves as a centralized hub for documentation, project management, and
 ---
 
 ## Project Overview
-- **Project Name**: webappfrontend
+- **Project Name**: Noctua
 - **Objective**: Briefly describe the purpose of this project.
-  - Example: "This project is designed to create an intuitive and interactive chatbot frontend with LLM integration for seamless user communication."
+  - Example: "This project is designed to create an intuitive and interactive chatbot frontend with LLM integration for Minerva students."
 - **Tech Stack**: 
   - `React`
   - `Next.js`

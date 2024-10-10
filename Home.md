@@ -44,14 +44,15 @@ This wiki serves as a centralized hub for documentation, project management, and
 - `firebase.js`: Firebase integration and configuration.
 
 ## API Documentation
-- 'GET/' /api/chat/getMessages?chatId=chat1
+
+### `GET /api/chat/getMessages?chatId=chat1`
 - Retrieves all messages for a given chat ID.
 
-- Parameters:
+#### Parameters:
+- **chatId** (string): The unique identifier of the conversation.
 
-- chatId (string): The unique identifier of the conversation.
-
-'''
+#### Response:
+```json
 {
   "messages": [
     {
@@ -61,20 +62,25 @@ This wiki serves as a centralized hub for documentation, project management, and
     }
   ]
 }
-'''
 
-- 'POST/' /api/chat/sendMessage
-Sends a new message and receives an AI response.
 
-'''
-** Request **
+### `GET /api/chat/getMessages?chatId=chat1`
+- Retrieves all messages for a given chat ID.
 
+
+### 'POST/ /api/chat/sendMessage'
+- Sends a new message and receives an AI response.
+
+#### Request body:
+```json
 {
   "chatId": "chat1",
   "message": "Hello"
 }
 
-** Repsonse **
+### Repsonse:
+
+```json
 {
   "messages": [
     {
@@ -90,5 +96,4 @@ Sends a new message and receives an AI response.
   ]
 }
 
-'''
 

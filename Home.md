@@ -1,6 +1,6 @@
 # webappfrontend Wiki
 
-Welcome to the **webappfrontend wiki**!
+Welcome to the **Noctua**!
 
 This wiki serves as a centralized hub for documentation, project management, and team collaboration. Use the links below to navigate through the various sections related to this project.
 

@@ -62,6 +62,7 @@ This wiki serves as a centralized hub for documentation, project management, and
     }
   ]
 }
+```
 
 
 ### `GET /api/chat/getMessages?chatId=chat1`
@@ -77,7 +78,7 @@ This wiki serves as a centralized hub for documentation, project management, and
   "chatId": "chat1",
   "message": "Hello"
 }
-
+```
 ### Repsonse:
 
 ```json
@@ -95,5 +96,6 @@ This wiki serves as a centralized hub for documentation, project management, and
     }
   ]
 }
+```
 
 

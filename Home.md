@@ -42,3 +42,53 @@ This wiki serves as a centralized hub for documentation, project management, and
 - `components/`: Reusable React components.
 - `api/`: API endpoints.
 - `firebase.js`: Firebase integration and configuration.
+
+## API Documentation
+- 'GET/' /api/chat/getMessages?chatId=chat1
+- Retrieves all messages for a given chat ID.
+
+- Parameters:
+
+- chatId (string): The unique identifier of the conversation.
+
+'''
+{
+  "messages": [
+    {
+      "content": "Hello",
+      "role": "user",
+      "timestamp": "2024-10-06T00:10:13.144Z"
+    }
+  ]
+}
+'''
+
+- 'POST/' /api/chat/sendMessage
+Sends a new message and receives an AI response.
+
+'''
+** Request **
+
+{
+  "chatId": "chat1",
+  "message": "Hello"
+}
+
+** Repsonse **
+{
+  "messages": [
+    {
+      "content": "Hello",
+      "role": "user",
+      "timestamp": "2024-10-06T00:10:13.144Z"
+    },
+    {
+      "content": "Hello, how can I assist you?",
+      "role": "assistant",
+      "timestamp": "2024-10-06T00:10:13.144Z"
+    }
+  ]
+}
+
+'''
+
